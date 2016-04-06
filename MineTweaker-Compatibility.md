@@ -24,6 +24,7 @@
 
 `mods.betterbeginnings.Smelter.addRecipe(IItemStack output, IIngredient input, float xp, int gravel, int bonus, float 
 bonusChance)`
+
 `mods.betterbeginnings.Smelter.addRecipe(IItemStack output, IIngredient input)`
 
 `mods.betterbeginnings.Smelter.removeRecipe(IItemStack output, IIngredient input)`
